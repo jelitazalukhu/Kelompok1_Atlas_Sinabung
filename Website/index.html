@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="id">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Atlas Sinabung · Web GIS Kabupaten Karo</title
+  ><link rel="stylesheet" href="vendor/leaflet.css" /><link
+    rel="stylesheet"
+    href="style.css"
+  />
+  <header>
+    <a class="brand" href="#beranda"
+      ><img src="assets/Ikon/puncak.svg" alt="" /> Atlas Sinabung</a
+    >
+    <nav>
+      <a href="#beranda">Beranda</a><a href="#peta">Peta Interaktif</a
+      ><a href="#analisis">Hasil Analisis</a
+      ><a href="#strategi">Strategi Evakuasi</a
+      ><a href="#tentang">Tentang Proyek</a>
+    </nav>
+  </header>
+  <main>
+    <section id="beranda" class="hero">
+      <div>
+        <small>KABUPATEN KARO / SUMATERA UTARA</small>
+        <h1>Atlas erupsi<br /><em>Gunung Sinabung</em></h1>
+        <p>
+          Telusuri kawasan pembatasan aktivitas, temukan desa di sekitarnya, dan
+          ikuti jalur simulasi menuju calon titik kumpul.
+        </p>
+        <div class="actions">
+          <a class="cta" href="#peta">Jelajahi peta ↗</a
+          ><a href="#strategi">Lihat strategi evakuasi →</a>
+        </div>
+      </div>
+      <figure>
+        <img
+          src="assets/atlas.webp"
+          alt="Peta kawasan pembatasan Sinabung dan jalur usulan di sekitarnya"
+        />
+        <figcaption>
+          Studi kasus · 31 Agustus 2026 <b>Level III (Siaga) saat itu</b>
+        </figcaption>
+      </figure>
+    </section>
+    <div id="stats" class="stats" aria-live="polite">
+      Memuat hasil analisis…
+    </div>
+    <section id="peta">
+      <small>EKSPLORASI WILAYAH</small>
+      <h2>Peta interaktif</h2>
+      <p>
+        Pilih desa untuk melihat posisinya terhadap kawasan, jalur yang
+        tersedia, dan fasilitas tujuannya.
+      </p>
+      <div class="workspace" id="work">
+        <aside id="side">
+          <div class="row">
+            <h3>Jelajahi desa</h3>
+            <button id="hide" aria-label="Tutup panel">×</button>
+          </div>
+          <label
+            >Cari nama desa<input
+              id="search"
+              placeholder="Misalnya Sukandebi" /></label
+          ><label
+            >Klasifikasi<select id="filter">
+              <option>Semua desa</option>
+              <option>Beririsan</option>
+              <option>Dekat</option>
+            </select></label
+          >
+          <div id="list"></div>
+          <div id="detail"></div>
+        </aside>
+        <div class="mapbox">
+          <div id="map" aria-label="Peta interaktif Sinabung"></div>
+          <div class="tools">
+            <button id="open">Desa</button><button id="reset">Reset</button
+            ><button id="full">Layar penuh</button
+            ><button id="layers">Layer & legenda</button>
+          </div>
+          <div id="leg" hidden></div>
+          <output id="msg" role="status"></output>
+        </div>
+      </div>
+      <p class="note">
+        Simulasi akademik berdasarkan laporan 31 Agustus 2026. Jalur dan lokasi
+        tujuan belum diverifikasi di lapangan. Untuk evakuasi resmi, ikuti
+        arahan BPBD dan PVMBG.
+      </p>
+    </section>
+    <section id="analisis">
+      <small>HASIL PENGOLAHAN QGIS</small>
+      <h2>Desa di sekitar kawasan</h2>
+      <div class="results">
+        <div>
+          <h3>Posisi wilayah desa</h3>
+          <div id="bars"></div>
+          <p>
+            “Beririsan” berarti sebagian luas desa masuk kawasan. “Dekat”
+            berarti batas desa berada paling jauh 1 km dari tepi kawasan.
+          </p>
+        </div>
+        <div>
+          <h3>Ketersediaan jalur</h3>
+          <div id="reasons"></div>
+        </div>
+      </div>
+      <h3>Telusuri hasil per desa</h3>
+      <div class="controls">
+        <input
+          aria-label="Cari desa dalam tabel"
+          id="ts"
+          placeholder="Cari desa atau kecamatan"
+        /><select id="tf" aria-label="Filter klasifikasi">
+          <option>Semua desa</option>
+          <option>Beririsan</option>
+          <option>Dekat</option>
+        </select>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Desa</th>
+              <th>Kecamatan</th>
+              <th>Posisi</th>
+              <th>Irisan (ha)</th>
+              <th>Jalur</th>
+              <th>Peta</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="strategi">
+      <small>PERENCANAAN EVAKUASI</small>
+      <h2>Dari wilayah desa ke titik kumpul</h2>
+      <ol class="steps">
+        <li>
+          <b>Kenali batas aktivitas</b>Periksa pembatasan yang berlaku sebelum
+          beraktivitas di sekitar gunung.
+        </li>
+        <li>
+          <b>Kenali calon tujuan</b>Lihat sekolah atau kantor desa di luar
+          kawasan yang dipetakan.
+        </li>
+        <li>
+          <b>Periksa jalur di lapangan</b>Cocokkan ruas jalan, jembatan, dan
+          akses masuk dengan kondisi sebenarnya.
+        </li>
+        <li>
+          <b>Dahulukan kelompok rentan</b>Rencanakan pendampingan bagi warga
+          yang memerlukan bantuan.
+        </li>
+        <li>
+          <b>Ikuti arahan petugas</b>Gunakan informasi resmi BPBD dan PVMBG
+          dalam keadaan darurat.
+        </li>
+      </ol>
+      <p>
+        Dalam studi ini, fasilitas disaring dengan jarak minimal 7,2 km dari
+        puncak, 1 km dari kawasan pembatasan, 120 m dari KRB pembanding 2015,
+        dan 100 m dari aliran terpetakan. Ambang ini merupakan pilihan analisis
+        akademik. Lokasi di luar kawasan tetap memerlukan pemeriksaan kapasitas,
+        akses, dan kondisi bahaya.
+      </p>
+      <button class="cta" id="showroutes">
+        Lihat jalur dan calon titik kumpul ↗
+      </button>
+    </section>
+    <section id="tentang">
+      <small>PRAKTIKUM SISTEM INFORMASI GEOGRAFIS</small>
+      <h2>Tentang proyek</h2>
+      <p>
+        Pemetaan Kawasan Rawan Erupsi Gunung Sinabung dan Perencanaan Jalur
+        Evakuasi Berbasis Web GIS membantu pembaca memahami batas aktivitas yang
+        sulit dibayangkan dari laporan tertulis. Peta menghubungkan wilayah desa
+        dengan pilihan jalan serta fasilitas tujuan.
+      </p>
+      <h3>Bagaimana peta ini dibuat?</h3>
+      <ol class="method">
+        <li>
+          <b>Pengumpulan data</b> Laporan resmi, batas wilayah, penduduk,
+          fasilitas dan jaringan jalan dikumpulkan dari sumber tercatat.
+        </li>
+        <li>
+          <b>Pengolahan QGIS</b> Radius 3 km ke segala arah dan perluasan hingga
+          6 km pada sektor selatan–timur mengacu pada laporan Badan Geologi.
+          Tepi sektor didekati dari Lampiran 3.
+        </li>
+        <li>
+          <b>Analisis spasial</b> Wilayah desa dibandingkan dengan batas
+          kawasan. Jarak dan luas dihitung dalam proyeksi UTM zona 47N.
+        </li>
+        <li>
+          <b>Perencanaan evakuasi</b> Simulasi memilih jalur terpendek pada
+          jaringan kendaraan yang memenuhi kriteria akses dan penyeberangan.
+        </li>
+        <li>
+          <b>Web GIS interaktif</b> Geometri hasil QGIS dikonversi ke WGS 84
+          untuk ditampilkan bersama atribut aslinya.
+        </li>
+      </ol>
+      <h3>Sumber dan tanggal data</h3>
+      <p>
+        Studi kasus mengacu pada 31 Agustus 2026. Data dikumpulkan pada November
+        2026, jumlah penduduk berasal dari 2024, dan KRB tahun 2015 digunakan
+        sebagai pembanding historis.
+      </p>
+      <details>
+        <summary>Lihat daftar sumber data</summary>
+        <div id="sources"></div>
+      </details>
+      <a href="assets/layout.png" target="_blank">Buka layout peta akhir ↗</a>
+      <h3>Kelompok 1 · KOM A’24</h3>
+      <p>
+        Jelita Crisna Zalukhu · Tegar Madya Shafwan · Auzan Taris · Annisa
+        Janati ’Adnin · Qori Azhari Purba
+      </p>
+      <p>D3 Teknik Informatika, Universitas Sumatera Utara.</p>
+    </section>
+  </main>
+  <footer>Atlas Sinabung · Praktikum SIG 2026/2027</footer>
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js"></script>
+</html>

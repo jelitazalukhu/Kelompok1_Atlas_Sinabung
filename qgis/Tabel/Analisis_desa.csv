@@ -1,0 +1,35 @@
+﻿kode,desa,kecamatan,posisi,irisan_ha,persen_wilayah,jarak_ke_zona_m,relokasi,penduduk_desa_2024,titik_osm,titik_jarak_zona_m,posisi_titik,hasil_rute
+12.06.16.2003,Kuta Tonggal,Naman Teran,Beririsan,218.06,95.67,0,Tahap II,382,Kuta Tonggal,0,Dalam zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.16.2002,Kutagugung,Naman Teran,Beririsan,79.86,2.93,0,Tahap III untuk Dusun Lau Kawar,1280,Kuta Gugung,639,Di luar zona,Relokasi khusus Dusun Lau Kawar; titik asal desa ditunda untuk verifikasi.
+12.06.16.2014,Sigarang-garang,Naman Teran,Beririsan,1064.74,69.04,0,Tahap III,1580,Sigarang Garang,29,Di luar zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.16.2005,Sukanalu,Naman Teran,Beririsan,66.74,10.41,0,Tahap III,1341,Suka Nalu,619,Di luar zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.16.2009,Sukandebi,Naman Teran,Beririsan,123.28,57.93,0,,1027,Suka Ndebi,535,Di luar zona,R01 menuju SD NEGERI 045955 UJUNG TERAN
+12.06.11.2015,Gurukinayan,Payung,Beririsan,654.17,90.23,0,Tahap II,2462,Gurukinayan,0,Dalam zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.11.2001,Payung,Payung,Beririsan,336.38,48.98,0,,1958,Payung,172,Di luar zona,R02 menuju Kantor Desa Batukarang
+12.06.11.2007,Selandi,Payung,Beririsan,44.62,18.92,0,,802,Selandi,162,Di luar zona,R03 menuju Kantor Desa Batukarang
+12.06.12.2025,Berastepu,Simpang Empat,Beririsan,456.48,100,0,Tahap II,2414,Berastepu,0,Dalam zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.12.2009,Gamber,Simpang Empat,Beririsan,324.39,100,0,Tahap II,640,Gamber,0,Dalam zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.12.2028,Jeraya,Simpang Empat,Beririsan,70.37,46.07,0,,771,Jeraya,322,Di luar zona,R04 menuju Kantor Desa Perteguhen
+12.06.12.2005,Kutatengah,Simpang Empat,Beririsan,206.74,99.86,0,,683,Kuta Tengah,0,Dalam zona,Tidak ada sambungan menuju calon tujuan yang lolos penapisan.
+12.06.12.2030,Perteguhen,Simpang Empat,Beririsan,16.6,4.77,0,,869,Perteguhen,1348,Di luar zona,R05 menuju Kantor Desa Ndoukumsiroga
+12.06.12.2007,Pintu Besi,Simpang Empat,Beririsan,119.47,82.69,0,,329,Pintu Besi,0,Dalam zona,R06 menuju Kantor Desa Perteguhen
+12.06.12.2006,Tigapancur,Simpang Empat,Beririsan,30.09,7.5,0,,1186,Tiga Pancur,153,Di luar zona,R07 menuju SD NEGERI 040472 BEGANDING
+12.06.12.2024,Torong,Simpang Empat,Beririsan,0.83,0.3,0,,136,Torong,457,Di luar zona,R08 menuju Kantor Desa Sadaperapih
+12.06.17.2004,Kutambaru,Tiganderket,Beririsan,90.12,14.9,0,,882,Kuta Mbaru,1915,Di luar zona,R09 menuju SD NEGERI 040497 PENAMPEN
+12.06.17.2002,Mardingding,Tiganderket,Beririsan,535.14,58.71,0,Tahap III,975,Mardingding,77,Di luar zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.17.2009,Perbaji,Tiganderket,Beririsan,4.77,1.76,0,,607,Perbaji,1028,Di luar zona,R10 menuju Kantor Desa Batukarang
+12.06.04.2035,Bekerah,Tigapanah,Beririsan,403.23,100,0,Tahap I,356,Bekerah,0,Dalam zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.04.2036,Simacem,Tigapanah,Beririsan,231.84,96.83,0,Tahap I,549,Simacem,0,Dalam zona,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.04.2034,Sukameriah,Tigapanah,Beririsan,159.25,100,0,Tahap I,544,,,Belum cocok,Asal relokasi; permukiman asal dikeluarkan dari simulasi.
+12.06.01.2007,Kandibata,Kabanjahe,Dekat,0,0,984.2,,2382,Kandibata,3043,Di luar zona,R11 menuju SMP NEGERI 3 KABANJAHE
+12.06.15.2007,Deram,Merdeka,Dekat,0,0,833,,464,Deram,1439,Di luar zona,R12 menuju SD NEGERI 045955 UJUNG TERAN
+12.06.15.2009,Sada Perarih,Merdeka,Dekat,0,0,965.3,,1499,Sada Perarih,2303,Di luar zona,Rute terpendek yang lolos memutar lebih dari tiga kali jarak lurus. Periksa akses lokal.
+12.06.16.2007,Kutarayat,Naman Teran,Dekat,0,0,587.7,,2510,Kuta Rayat,1245,Di luar zona,Tidak ada sambungan menuju calon tujuan yang lolos penapisan.
+12.06.16.2004,Naman,Naman Teran,Dekat,0,0,636.9,,1721,Naman,1638,Di luar zona,R13 menuju SD NEGERI 045955 UJUNG TERAN
+12.06.16.2013,Sukatepu,Naman Teran,Dekat,0,0,123.6,,967,Sukatepu,1753,Di luar zona,R14 menuju SD NEGERI 045955 UJUNG TERAN
+12.06.11.2017,Cimbang,Payung,Dekat,0,0,576.9,,312,Cimbang,834,Di luar zona,R15 menuju Kantor Desa Beganding
+12.06.11.2004,Rimo Kayu,Payung,Dekat,0,0,730.9,,744,Rimokayu,1928,Di luar zona,R16 menuju Kantor Desa Batukarang
+12.06.11.2025,Ujung Payung,Payung,Dekat,0,0,568.7,,367,Ujung Payung,839,Di luar zona,R17 menuju Kantor Desa Beganding
+12.06.12.2022,Beganding,Simpang Empat,Dekat,0,0,80.4,,1772,Beganding,1874,Di luar zona,R18 menuju SD NEGERI 040464 KANDIBATA
+12.06.12.2026,Surbakti,Simpang Empat,Dekat,0,0,312.1,,2308,Surbakti,1923,Di luar zona,R19 menuju Kantor Desa Ndoukumsiroga
+12.06.17.2010,Temburun,Tiganderket,Dekat,0,0,770.1,,378,Temburun,1757,Di luar zona,R20 menuju Kantor Desa Batukarang

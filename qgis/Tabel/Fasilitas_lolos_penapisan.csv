@@ -1,0 +1,85 @@
+﻿nama,desa,jenis,sumber_id,jarak_zona_m,jarak_sungai_m,jarak_simpul_m
+Kantor Desa Lingga,Lingga,Kantor Kepala Desa,29524,4103,1760,21
+Kantor Desa Batukarang,Batukarang,Kantor Kepala Desa,29525,3753,301,7
+Kantor Desa Beganding,Beganding,Kantor Kepala Desa,29527,1833,1244,13
+Kantor Desa Parbesi,Perbesi,Kantor Kepala Desa,29528,12055,183,6
+Kantor Desa Narigunungsatu,Narigunung I,Kantor Kepala Desa,29530,5636,1125,4
+Kantor Desa Perteguhen,Perteguhen,Kantor Kepala Desa,29538,1418,551,23
+Kantor Desa Narigunungdua,Narigunung II,Kantor Kepala Desa,29539,6412,1307,12
+Kantor Desa Tanjungmbelang,Tanjung Mbelang,Kantor Kepala Desa,29540,7380,1918,2
+Kantor Desa Ndoukumsiroga,Ndokumsiroga,Kantor Kepala Desa,29541,2619,1276,3
+Kantor Desa Tanjungpulo,Tanjung Pulo,Kantor Kepala Desa,29569,7934,1762,11
+Kantor Desa Bintangmeriah,Bintang Meriah,Kantor Kepala Desa,29575,8864,1614,13
+Kantor Desa Kutakepar,Kutakepar,Kantor Kepala Desa,29578,5348,3643,6
+Kantor Desa Laubuluh,Lau Buluh,Kantor Kepala Desa,29580,10439,6663,10
+Kantor Desa Kutabuluhgugung,Kutabuluh Gugung,Kantor Kepala Desa,29584,9598,5675,3
+Kantor Desa Kutabuluh,Kutabuluh,Kantor Kepala Desa,29586,9735,5562,2
+Kantor Desa Jinabun,Jinabun,Kantor Kepala Desa,29587,8332,4262,22
+Kantor Desa Penampen,Penampen,Kantor Kepala Desa,29588,5281,2379,5
+Kantor Desa Sadaperapih,Sada Perarih,Kantor Kepala Desa,29590,2267,1601,11
+Kantor Desa Kutagaluh,Kutagaluh,Kantor Kepala Desa,29595,6974,2506,11
+Kantor Desa Siabang-abang,Siabang-abang,Kantor Kepala Desa,29598,8651,3888,14
+Kantor Desa Ujungteran,Ujung Teran,Kantor Kepala Desa,29606,3389,1691,7
+Kantor Desa Kineppen,Kineppen,Kantor Kepala Desa,29616,2804,941,18
+Kantor Desa Kacaribu,Kacaribu,Kantor Kepala Desa,29617,6158,152,28
+Kantor Desa Selakar,Selakkar,Kantor Kepala Desa,29619,8644,2514,11
+Kantor Desa Bendarmeriah,Bandar Meriah,Kantor Kepala Desa,29620,3772,1013,8
+Kantor Desa Bungabaru,Bunga Baru,Kantor Kepala Desa,29621,10180,3480,19
+Kantor Desa Sukarame,Sukarame,Kantor Kepala Desa,29622,4296,938,5
+Kantor Desa Buluhnaman,Buluhnaman,Kantor Kepala Desa,29623,4031,1230,1
+Kantor Desa Kutagerat,Kuta Gerat,Kantor Kepala Desa,29625,5015,1600,6
+Kantor Desa Lausimono,Lau Simomo,Kantor Kepala Desa,29627,6075,990,10
+Kantor Desa Silumbia,Sirumbia,Kantor Kepala Desa,29636,2543,629,13
+Kantor Desa Singgamanik,Singgamanik,Kantor Kepala Desa,29638,6445,839,6
+Kantor Desa Nangbelawan,Nangbelawan,Kantor Kepala Desa,29641,3990,133,7
+Kantor Desa Sarinembah,Sarinembah,Kantor Kepala Desa,29647,7554,996,14
+Kantor Desa Nageri,Nageri,Kantor Kepala Desa,29650,3688,669,9
+Kantor Desa Surbakti,Surbakti,Kantor Kepala Desa,29670,1900,2206,3
+Jambur Nang Belawan,Nangbelawan,Balai pertemuan,way/260785311,3966,152,20
+SD NEGERI 040467 LINGGA,Lingga,SD,10202041,4354,1528,30
+SD NEGERI 040490 BATUKARANG,Batukarang,SD,10202067,4108,518,67
+SD NEGERI 044833 NARI GUNUNG,Narigunung I,SD,10202146,6199,1117,38
+SD NEGERI 046574 SADAPERARIH,Sada Perarih,SD,10201896,2390,1824,13
+SD NEGERI 040496 TANJUNG,Tanjung Mbelang,SD,10202062,7523,2010,22
+SD NEGERI 043939 KUTAGALUH,Kutagaluh,SD,10202122,7391,2556,8
+SD NEGERI 040501 BINTANG MERIAH,Bintang Meriah,SD,10202056,8727,1636,17
+SMP NEGERI 1 MUNTE,Munte,SMP,10201962,5728,972,43
+SD NEGERI 044842 BERTAH,Buluhnaman,SD,10201911,3792,824,36
+SMP NEGERI 2 MUNTE,Sarinembah,SMP,10201972,7318,947,46
+SD NEGERI 040469 SURBAKTI,Surbakti,SD,10220423,1695,1815,38
+SD NEGERI 040574 BUNGABARU,Bunga Baru,SD,10202138,10772,3855,35
+SD NEGERI 043952 SUKARAMAI,Sukarame,SD,10202158,4510,1022,77
+SD NEGERI 043953 SINGGAMANIK,Singgamanik,SD,10202159,6334,878,39
+SD NEGERI 043948 SIABANG ABANG,Siabang-abang,SD,10202154,8553,3869,25
+SD NEGERI 046575 KUTABULUH GUGUNG,Lau Buluh,SD,10201862,10260,6309,27
+SD NEGERI 046412 NAGERI,Buluhnaman,SD,10201929,4095,1371,10
+SMA NEGERI 1 KUTABULUH,Kutabuluh,SMA,10261212,9458,4903,35
+SD NEGERI 043940 PERBESI,Pertumbuken,SD,10202124,11271,486,55
+SD NEGERI 045953 SELAKKAR,Selakkar,SD,10201919,8776,2583,21
+SD NEGERI 040464 KANDIBATA,Kandibata,SD,10202048,2856,383,18
+SMP NEGERI 1 SIMPANGEMPAT,Lingga,SMP,10201975,4404,1511,19
+SD NEGERI 040500 JINABUN,Jinabun,SD,10202055,8398,4106,55
+SD NEGERI 040497 PENAMPEN,Penampen,SD,10202061,5134,2339,22
+SD NEGERI 040492 BATUKARANG,Batukarang,SD,10202069,3937,502,23
+SD NEGERI 040499 KUTABULUH,Kutabuluh,SD,10202054,9379,5128,24
+SD NEGERI 040577 KUTAGERAT,Kuta Gerat,SD,69772552,4355,978,29
+SD NEGERI 040466 LAUSIMOMO,Gurubenua,SD,10202049,6192,817,28
+SD NEGERI 047176 SIRUMBIA,Sirumbia,SD,10201872,2692,519,14
+SD NEGERI 040495 JANDIMERIAH,Jandimeriah,SD,10202063,5625,287,31
+SD NEGERI 048000 KUTAKEPAR,Kutakepar,SD,10201892,4688,3216,27
+SD NEGERI 043951 SURBAKTI,Surbakti,SD,10202157,1656,1843,38
+SD NEGERI 043934 KABANJAHE,Kacaribu,SD,10202128,6385,375,14
+SD NEGERI 040491 BATUKARANG,Batukarang,SD,10202068,4073,501,38
+SD NEGERI 043949 LAUBULUH,Lau Buluh,SD,10202155,10810,6428,24
+SMP NEGERI 2 SIMPANGEMPAT,Ndokumsiroga,SMP,10201963,2824,1727,46
+SD NEGERI 045955 UJUNG TERAN,Deram,SD,10201932,2347,1681,18
+SMP NEGERI 1 KUTABULUH,Kutabuluh,SMP,10201947,9230,4858,38
+SD NEGERI 046415 BATUKARANG,Batukarang,SD,10201921,4275,461,35
+SD NEGERI 040508 SARINEMBAH,Sarinembah,SD,10202163,7122,1085,46
+SMA NEGERI 1 MUNTE,Singgamanik,SMA,10201987,5510,716,29
+SD NEGERI 044832 LINGGA,Lingga,SD,10202145,4376,1523,20
+SD NEGERI 040472 BEGANDING,Beganding,SD,10202031,1700,1444,38
+SD NEGERI 046423 PERBESI SIMBELANG,Pertumbuken,SD,10201927,11319,493,58
+SMP NEGERI 3 KABANJAHE,Kandibata,SMP,10201969,3602,206,33
+SD NEGERI 040514 KINEPPEN,Kineppen,SD,10202179,2246,644,31
+SD NEGERI 045954 NANGBELAWAN,Nangbelawan,SD,10201931,3792,288,4
